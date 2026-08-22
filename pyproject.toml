@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frontend-api-change-analyzer"
+version = "0.2.1"
+description = "Python development-time assistant for API-schema monitoring, JavaScript/JSX impact localization, LLM adaptation, validation, hybrid UI regression, and developer review."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Kebria Zaman" }]
+dependencies = [
+  "tree-sitter>=0.25,<0.27",
+  "tree-sitter-javascript>=0.25,<0.26",
+]
+
+[project.optional-dependencies]
+regression = [
+  "playwright>=1.45",
+  "Pillow>=10.0",
+]
+llm = [
+  "openai>=1.0",
+]
+desktop = [
+  "PySide6>=6.7",
+]
+all = [
+  "playwright>=1.45",
+  "Pillow>=10.0",
+  "openai>=1.0",
+  "PySide6>=6.7",
+]
+
+[project.scripts]
+fda = "frontend_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

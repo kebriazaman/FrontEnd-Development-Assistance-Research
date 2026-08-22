@@ -1,0 +1,2 @@
+[console_scripts]
+fda = frontend_analyzer.cli:main

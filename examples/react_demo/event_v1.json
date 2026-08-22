@@ -1,0 +1,15 @@
+{
+  "event_id": "example-v1",
+  "observed_at": "2026-08-10T10:00:00Z",
+  "method": "GET",
+  "url": "https://api.example.test/api/profile",
+  "endpoint": "/api/profile",
+  "host": "api.example.test",
+  "status_code": 200,
+  "page_url": "http://localhost:5173/profile",
+  "route": "/profile",
+  "response_json": {
+    "customerName": "Ali",
+    "email": "ali@example.com"
+  }
+}
