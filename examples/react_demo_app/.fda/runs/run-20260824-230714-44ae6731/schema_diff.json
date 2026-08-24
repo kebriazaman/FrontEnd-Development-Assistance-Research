@@ -1,0 +1,15 @@
+[
+  {
+    "kind": "field_renamed",
+    "old_path": "fullName",
+    "new_path": "customerName",
+    "old_type": "string",
+    "new_type": "string",
+    "confidence": 0.85,
+    "evidence": {
+      "value_similarity": 1.0,
+      "name_similarity": 0.5,
+      "type_compatibility": 1.0
+    }
+  }
+]

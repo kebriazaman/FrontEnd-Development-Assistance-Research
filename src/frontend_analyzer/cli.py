@@ -6,6 +6,8 @@ import os
 import shutil
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 from frontend_analyzer.agent import DevelopmentAnalyzerAgent
 from frontend_analyzer.analysis.project_index import ProjectIndex
 from frontend_analyzer.config import AnalyzerConfig, split_command
@@ -239,6 +241,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main() -> int:
+    load_dotenv()
     parser = build_parser()
     args = parser.parse_args()
     return int(args.func(args) or 0)

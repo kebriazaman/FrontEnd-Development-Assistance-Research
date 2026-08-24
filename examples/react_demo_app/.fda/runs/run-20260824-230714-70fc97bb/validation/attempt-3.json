@@ -1,0 +1,54 @@
+{
+  "passed": false,
+  "syntax": [
+    {
+      "file": "src/components/ProfileHeader.jsx",
+      "status": "PASS",
+      "reason": "JavaScript/JSX parsed successfully."
+    }
+  ],
+  "commands": [
+    {
+      "name": "lint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "returncode": null,
+      "stdout": "",
+      "stderr": "[WinError 2] The system cannot find the file specified",
+      "status": "FAIL",
+      "duration_seconds": 0.0
+    },
+    {
+      "name": "test",
+      "command": [
+        "npm",
+        "run",
+        "test",
+        "--",
+        "--run"
+      ],
+      "returncode": null,
+      "stdout": "",
+      "stderr": "[WinError 2] The system cannot find the file specified",
+      "status": "FAIL",
+      "duration_seconds": 0.0
+    },
+    {
+      "name": "build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "returncode": null,
+      "stdout": "",
+      "stderr": "[WinError 2] The system cannot find the file specified",
+      "status": "FAIL",
+      "duration_seconds": 0.0
+    }
+  ],
+  "attempt": 3
+}

@@ -1,0 +1,112 @@
+{
+  "project_name": "react_demo_app",
+  "project_root": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app",
+  "source_roots": [
+    "src"
+  ],
+  "allowed_api_hosts": [
+    "127.0.0.1"
+  ],
+  "proxy_port": 8080,
+  "state_dir": ".fda",
+  "max_json_bytes": 2000000,
+  "source_extensions": [
+    ".js",
+    ".jsx",
+    ".mjs",
+    ".cjs"
+  ],
+  "ignored_dirs": [
+    "node_modules",
+    ".git",
+    "dist",
+    "build",
+    "coverage",
+    ".next",
+    ".vite",
+    ".fda"
+  ],
+  "http_client_names": [
+    "axios",
+    "api",
+    "apiClient",
+    "client",
+    "http",
+    "httpClient"
+  ],
+  "auto_pipeline": true,
+  "llm_provider": "openai",
+  "llm_model": "gpt-4o",
+  "llm_command": [],
+  "max_validation_refinements": 2,
+  "max_regression_refinements": 2,
+  "llm_timeout_seconds": 300,
+  "worktree_dir_name": "worktrees",
+  "keep_candidate_worktrees": true,
+  "validation_commands": [
+    {
+      "name": "lint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "required": true,
+      "timeout_seconds": 180
+    },
+    {
+      "name": "test",
+      "command": [
+        "npm",
+        "run",
+        "test",
+        "--",
+        "--run"
+      ],
+      "required": true,
+      "timeout_seconds": 240
+    },
+    {
+      "name": "build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "required": true,
+      "timeout_seconds": 300
+    }
+  ],
+  "regression_enabled": true,
+  "dev_server_command": [
+    "npm",
+    "run",
+    "dev",
+    "--",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "{port}"
+  ],
+  "baseline_port": 41730,
+  "candidate_port": 41731,
+  "server_start_timeout_seconds": 60,
+  "browser": "chromium",
+  "browser_headless": true,
+  "viewport_width": 1440,
+  "viewport_height": 900,
+  "settle_ms": 700,
+  "loading_capture_ms": 300,
+  "loading_response_delay_ms": 1800,
+  "visual_diff_threshold": 0.035,
+  "visual_pixel_channel_threshold": 24,
+  "strict_accessibility": true,
+  "axe_core_path": null,
+  "regression_states": [
+    "success",
+    "loading",
+    "empty",
+    "error"
+  ],
+  "fixture_dir": ".fda/fixtures"
+}

@@ -1,0 +1,13 @@
+{
+  "summary": "The API changed `customerName` to `fullName`. Updated frontend code to reflect this change.",
+  "changes": [
+    {
+      "path": "src/components/ProfileHeader.jsx",
+      "new_content": "export default function ProfileHeader({ profile }) {\n  return (\n    <section className=\"card\" data-testid=\"profile-card\">\n      <h1 data-testid=\"customer-name\">{profile.fullName}</h1>\n      <p data-testid=\"customer-email\">{profile.email}</p>\n      <button type=\"button\">Edit Profile</button>\n    </section>\n  );\n}\n",
+      "rationale": "The field `customerName` was renamed to `fullName` in the API response schema."
+    }
+  ],
+  "confidence": 0.85,
+  "requires_manual_review": false,
+  "notes": []
+}

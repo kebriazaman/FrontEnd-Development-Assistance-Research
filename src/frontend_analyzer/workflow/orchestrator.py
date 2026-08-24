@@ -234,7 +234,14 @@ def _allowed_files(package: dict[str, Any]) -> list[str]:
     files = []
     for snippet in package.get("snippets", []):
         rel = snippet.get("file")
-        if rel and rel not in files:
+        if not rel:
+            continue
+        path = Path(rel)
+        # Snippets should be relative; skip absolutes and normalize separators for Windows.
+        if path.is_absolute():
+            continue
+        rel = path.as_posix()
+        if rel not in files:
             files.append(rel)
     for evidence in package.get("evidence", []):
         rel = evidence.get("file")
@@ -244,6 +251,7 @@ def _allowed_files(package: dict[str, Any]) -> list[str]:
         # The locator may store absolute paths in evidence while snippets are relative.
         if path.is_absolute():
             continue
+        rel = path.as_posix()
         if rel not in files:
             files.append(rel)
     return sorted(files)

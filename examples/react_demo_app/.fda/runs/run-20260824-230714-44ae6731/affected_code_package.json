@@ -1,0 +1,55 @@
+{
+  "run_id": "run-20260824-230714-44ae6731",
+  "endpoint": "/api/profile",
+  "method": "GET",
+  "page_url": "http://127.0.0.1:5173/",
+  "route": "/",
+  "old_schema": {
+    "properties": {
+      "email": {
+        "type": "string"
+      },
+      "fullName": {
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "new_schema": {
+    "type": "object",
+    "properties": {
+      "customerName": {
+        "type": "string"
+      },
+      "email": {
+        "type": "string"
+      }
+    }
+  },
+  "changes": [
+    {
+      "kind": "field_renamed",
+      "old_path": "fullName",
+      "new_path": "customerName",
+      "old_type": "string",
+      "new_type": "string",
+      "confidence": 0.85,
+      "evidence": {
+        "value_similarity": 1.0,
+        "name_similarity": 0.5,
+        "type_compatibility": 1.0
+      }
+    }
+  ],
+  "evidence": [],
+  "snippets": [],
+  "constraints": [
+    "Modify only code required by the detected API schema change.",
+    "Do not modify backend code or unrelated frontend files.",
+    "Preserve existing UI structure and behavior unless the schema change requires a safe adaptation.",
+    "Preserve loading, success, empty, and error states.",
+    "Handle null, undefined, and missing values safely.",
+    "Do not invent backend fields that are absent from the new schema.",
+    "Return a focused patch suitable for application in a temporary working copy."
+  ]
+}

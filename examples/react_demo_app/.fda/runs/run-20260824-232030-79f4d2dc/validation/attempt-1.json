@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "syntax": [
+    {
+      "file": "src/components/ProfileHeader.jsx",
+      "status": "PASS",
+      "reason": "JavaScript/JSX parsed successfully."
+    }
+  ],
+  "commands": [
+    {
+      "name": "lint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "returncode": 0,
+      "stdout": "\n> fda-react-demo@0.0.1 lint\n> eslint src\n\n",
+      "stderr": "npm warn Unknown env config \"devdir\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n",
+      "status": "PASS",
+      "duration_seconds": 1.125
+    },
+    {
+      "name": "test",
+      "command": [
+        "npm",
+        "run",
+        "test",
+        "--",
+        "--run"
+      ],
+      "returncode": 0,
+      "stdout": "\n> fda-react-demo@0.0.1 test\n> vitest --run\n\n\n RUN  v4.1.11 C:/Users/Umar Aslam/Desktop/FrontEnd-Development-Assistance-Research/examples/react_demo_app/.fda/worktrees/run-20260824-232030-79f4d2dc/candidate\n\n\n Test Files  1 passed (1)\n      Tests  1 passed (1)\n   Start at  23:23:44\n   Duration  264ms (transform 24ms, setup 0ms, import 39ms, tests 3ms, environment 0ms)\n\n",
+      "stderr": "npm warn Unknown env config \"devdir\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n",
+      "status": "PASS",
+      "duration_seconds": 1.281
+    },
+    {
+      "name": "build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "returncode": 0,
+      "stdout": "\n> fda-react-demo@0.0.1 build\n> vite build\n\nvite v8.2.2 building client environment for production...\ntransforming...\nâœ“ 20 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                   0.34 kB â”‚ gzip:  0.25 kB\ndist/assets/index-Cls44nzW.css    0.22 kB â”‚ gzip:  0.18 kB\ndist/assets/index-DOT8DTSp.js   192.02 kB â”‚ gzip: 60.62 kB\n\nâœ“ built in 149ms\n",
+      "stderr": "npm warn Unknown env config \"devdir\". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.\n",
+      "status": "PASS",
+      "duration_seconds": 1.031
+    }
+  ],
+  "attempt": 1
+}

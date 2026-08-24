@@ -1,0 +1,165 @@
+{
+  "run_id": "run-20260824-230816-87994e3e",
+  "status": "review_ready",
+  "recommendation": "REJECT",
+  "schema_change": [
+    {
+      "kind": "field_renamed",
+      "old_path": "customerName",
+      "new_path": "fullName",
+      "old_type": "string",
+      "new_type": "string",
+      "confidence": 0.85,
+      "evidence": {
+        "value_similarity": 1.0,
+        "name_similarity": 0.5,
+        "type_compatibility": 1.0
+      }
+    }
+  ],
+  "endpoint": {
+    "method": "GET",
+    "path": "/api/profile"
+  },
+  "page_url": "http://127.0.0.1:5173/",
+  "route": "/",
+  "affected_evidence": [
+    {
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+      "symbol": "ProfileHeader",
+      "line": 4,
+      "reason": "Rendered/used field matches the removed or changed API field.",
+      "field_expression": "profile.customerName",
+      "dependency_path": [
+        "GET /api/profile",
+        "getProfile",
+        "useProfile",
+        "ProfilePage",
+        "ProfileHeader"
+      ]
+    },
+    {
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js",
+      "symbol": "getProfile",
+      "line": 1,
+      "reason": "Dependency-chain context for the affected UI field.",
+      "field_expression": null,
+      "dependency_path": [
+        "GET /api/profile",
+        "getProfile",
+        "useProfile",
+        "ProfilePage",
+        "ProfileHeader"
+      ]
+    },
+    {
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js",
+      "symbol": "useProfile",
+      "line": 4,
+      "reason": "Dependency-chain context for the affected UI field.",
+      "field_expression": null,
+      "dependency_path": [
+        "GET /api/profile",
+        "getProfile",
+        "useProfile",
+        "ProfilePage",
+        "ProfileHeader"
+      ]
+    },
+    {
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx",
+      "symbol": "ProfilePage",
+      "line": 4,
+      "reason": "Dependency-chain context for the affected UI field.",
+      "field_expression": null,
+      "dependency_path": [
+        "GET /api/profile",
+        "getProfile",
+        "useProfile",
+        "ProfilePage",
+        "ProfileHeader"
+      ]
+    }
+  ],
+  "changed_files": [
+    "src/components/ProfileHeader.jsx"
+  ],
+  "adaptation": {
+    "summary": "Updated frontend code to handle the renamed API field from 'customerName' to 'fullName'.",
+    "changes": [
+      {
+        "path": "src/components/ProfileHeader.jsx",
+        "new_content": "export default function ProfileHeader({ profile }) {\n  return (\n    <section className=\"card\" data-testid=\"profile-card\">\n      <h1 data-testid=\"customer-name\">{profile.fullName}</h1>\n      <p data-testid=\"customer-email\">{profile.email}</p>\n      <button type=\"button\">Edit Profile</button>\n    </section>\n  );\n}\n",
+        "rationale": "The component previously referenced a field that has been renamed from 'customerName' to 'fullName'."
+      }
+    ],
+    "confidence": 0.85,
+    "requires_manual_review": false,
+    "notes": []
+  },
+  "patch_file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260824-230816-87994e3e\\patch.diff",
+  "candidate_root": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\worktrees\\run-20260824-230816-87994e3e\\candidate",
+  "validation": {
+    "passed": false,
+    "syntax": [
+      {
+        "file": "src/components/ProfileHeader.jsx",
+        "status": "PASS",
+        "reason": "JavaScript/JSX parsed successfully."
+      }
+    ],
+    "commands": [
+      {
+        "name": "lint",
+        "command": [
+          "npm",
+          "run",
+          "lint"
+        ],
+        "returncode": null,
+        "stdout": "",
+        "stderr": "[WinError 2] The system cannot find the file specified",
+        "status": "FAIL",
+        "duration_seconds": 0.0
+      },
+      {
+        "name": "test",
+        "command": [
+          "npm",
+          "run",
+          "test",
+          "--",
+          "--run"
+        ],
+        "returncode": null,
+        "stdout": "",
+        "stderr": "[WinError 2] The system cannot find the file specified",
+        "status": "FAIL",
+        "duration_seconds": 0.0
+      },
+      {
+        "name": "build",
+        "command": [
+          "npm",
+          "run",
+          "build"
+        ],
+        "returncode": null,
+        "stdout": "",
+        "stderr": "[WinError 2] The system cannot find the file specified",
+        "status": "FAIL",
+        "duration_seconds": 0.015
+      }
+    ],
+    "attempt": 3
+  },
+  "regression": null,
+  "developer_actions": [
+    "ACCEPT",
+    "DECLINE",
+    "MANUAL_REVIEW"
+  ],
+  "notes": [
+    "Static validation did not pass within the configured limited refinement cycle."
+  ]
+}

@@ -5,6 +5,7 @@ from frontend_analyzer.config import AnalyzerConfig
 from frontend_analyzer.llm.parser import parse_adaptation_response
 from frontend_analyzer.patching.worktree import CandidateWorkspace
 from frontend_analyzer.regression.compare import data_binding_check
+from frontend_analyzer.workflow.orchestrator import _allowed_files
 
 
 def test_llm_json_parser():
@@ -30,6 +31,41 @@ def test_candidate_workspace_accept(tmp_path: Path):
     ws.apply(response, {"src/a.js"})
     ws.accept()
     assert (project / "src" / "a.js").read_text() == "const newName = 1;\n"
+
+
+def test_allowed_files_normalizes_windows_separators(tmp_path: Path):
+    package = {
+        "snippets": [
+            {"file": r"src\components\ProfileHeader.jsx", "source": "x"},
+        ],
+        "evidence": [
+            {"file": str(tmp_path / "src" / "components" / "ProfileHeader.jsx")},
+            {"file": r"src\hooks\useProfile.js"},
+        ],
+    }
+    allowed = _allowed_files(package)
+    assert allowed == [
+        "src/components/ProfileHeader.jsx",
+        "src/hooks/useProfile.js",
+    ]
+
+    project = tmp_path / "project"
+    header = project / "src" / "components" / "ProfileHeader.jsx"
+    header.parent.mkdir(parents=True)
+    header.write_text("const old = 1;\n", encoding="utf-8")
+    config = AnalyzerConfig(project_name="x", project_root=str(project), auto_pipeline=False)
+    ws = CandidateWorkspace(config, "run-win-paths")
+    ws.create(allowed)
+    response = parse_adaptation_response(json.dumps({
+        "summary": "rename",
+        "changes": [{
+            "path": "src/components/ProfileHeader.jsx",
+            "new_content": "const next = 1;\n",
+        }],
+    }))
+    changed = ws.apply(response, set(allowed))
+    assert changed == ["src/components/ProfileHeader.jsx"]
+    assert (ws.root / "src/components/ProfileHeader.jsx").read_text(encoding="utf-8") == "const next = 1;\n"
 
 
 def test_data_binding_rename():

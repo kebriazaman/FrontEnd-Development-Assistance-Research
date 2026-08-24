@@ -1,0 +1,13 @@
+{
+  "summary": "Rename 'customerName' to 'fullName' following the API schema change.",
+  "changes": [
+    {
+      "path": "src/components/ProfileHeader.jsx",
+      "new_content": "export default function ProfileHeader({ profile }) {\n  return (\n    <section className=\"card\" data-testid=\"profile-card\">\n      <h1 data-testid=\"customer-name\">{profile.fullName}</h1>\n      <p data-testid=\"customer-email\">{profile.email}</p>\n      <button type=\"button\">Edit Profile</button>\n    </section>\n  );\n}\n",
+      "rationale": "The component was using 'customerName' which is now renamed to 'fullName'."
+    }
+  ],
+  "confidence": 0.85,
+  "requires_manual_review": false,
+  "notes": []
+}

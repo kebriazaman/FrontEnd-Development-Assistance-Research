@@ -1,0 +1,11 @@
+{
+  "type": "object",
+  "properties": {
+    "customerName": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    }
+  }
+}

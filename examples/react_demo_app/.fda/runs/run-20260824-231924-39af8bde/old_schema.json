@@ -1,0 +1,11 @@
+{
+  "properties": {
+    "email": {
+      "type": "string"
+    },
+    "fullName": {
+      "type": "string"
+    }
+  },
+  "type": "object"
+}

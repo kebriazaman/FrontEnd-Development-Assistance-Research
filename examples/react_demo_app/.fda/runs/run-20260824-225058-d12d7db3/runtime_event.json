@@ -1,0 +1,15 @@
+{
+  "event_id": "evt-change-v2",
+  "observed_at": "2026-08-24T17:50:30Z",
+  "method": "GET",
+  "url": "http://127.0.0.1:8000/api/profile",
+  "endpoint": "/api/profile",
+  "host": "127.0.0.1",
+  "status_code": 200,
+  "page_url": "http://127.0.0.1:5173/",
+  "route": "/",
+  "response_json": {
+    "fullName": "Ali",
+    "email": "ali@example.com"
+  }
+}

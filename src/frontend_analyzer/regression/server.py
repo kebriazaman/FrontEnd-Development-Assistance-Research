@@ -3,11 +3,11 @@ from __future__ import annotations
 import os
 import subprocess
 import time
-import urllib.error
 import urllib.request
 from pathlib import Path
 
 from frontend_analyzer.config import AnalyzerConfig
+from frontend_analyzer.util.process import popen_process
 
 
 class ManagedDevServer:
@@ -30,7 +30,7 @@ class ManagedDevServer:
         popen_kwargs = {}
         if os.name == "nt":
             popen_kwargs["creationflags"] = subprocess.CREATE_NEW_PROCESS_GROUP
-        self.process = subprocess.Popen(
+        self.process = popen_process(
             command,
             cwd=self.root,
             env=env,

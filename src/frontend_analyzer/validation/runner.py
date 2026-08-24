@@ -7,6 +7,7 @@ from typing import Any
 
 from frontend_analyzer.config import AnalyzerConfig, ValidationCommandConfig
 from frontend_analyzer.models import CommandResult, ValidationReport
+from frontend_analyzer.util.process import run_process
 
 
 class StaticValidator:
@@ -50,7 +51,7 @@ class StaticValidator:
         if not config.command:
             return CommandResult(config.name, [], None, "", "", "SKIP", 0.0)
         try:
-            result = subprocess.run(
+            result = run_process(
                 config.command,
                 cwd=cwd,
                 text=True,

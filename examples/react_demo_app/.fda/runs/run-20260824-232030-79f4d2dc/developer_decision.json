@@ -1,0 +1,9 @@
+{
+  "run_id": "run-20260824-232030-79f4d2dc",
+  "decision": "accepted",
+  "decision_at": "2026-08-24T18:27:23.978243+00:00",
+  "files": [
+    "src/components/ProfileHeader.jsx"
+  ],
+  "forced": false
+}
