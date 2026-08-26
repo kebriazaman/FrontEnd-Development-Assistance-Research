@@ -5,6 +5,7 @@ from frontend_analyzer.config import AnalyzerConfig
 from frontend_analyzer.llm.parser import parse_adaptation_response
 from frontend_analyzer.patching.worktree import CandidateWorkspace
 from frontend_analyzer.regression.compare import data_binding_check
+from frontend_analyzer.review.manager import ReviewManager
 from frontend_analyzer.workflow.orchestrator import _allowed_files
 
 
@@ -31,6 +32,47 @@ def test_candidate_workspace_accept(tmp_path: Path):
     ws.apply(response, {"src/a.js"})
     ws.accept()
     assert (project / "src" / "a.js").read_text() == "const newName = 1;\n"
+
+
+def test_accept_mirrors_changed_files(tmp_path: Path):
+    primary = tmp_path / "react_demo_app"
+    mirror = tmp_path / "react_demo"
+    (primary / "src").mkdir(parents=True)
+    (mirror / "src").mkdir(parents=True)
+    (primary / "src" / "a.js").write_text("const oldName = 1;\n", encoding="utf-8")
+    (mirror / "src" / "a.js").write_text("const oldName = 1;\n", encoding="utf-8")
+
+    config = AnalyzerConfig(
+        project_name="x",
+        project_root=str(primary),
+        auto_pipeline=False,
+        accept_mirror_roots=["../react_demo"],
+        keep_candidate_worktrees=True,
+    )
+    run_id = "run-mirror-1"
+    ws = CandidateWorkspace(config, run_id)
+    ws.create(["src/a.js"])
+    response = parse_adaptation_response(json.dumps({
+        "summary": "change",
+        "changes": [{"path": "src/a.js", "new_content": "const newName = 1;\n"}],
+    }))
+    ws.apply(response, {"src/a.js"})
+
+    run_dir = config.run_path / run_id
+    run_dir.mkdir(parents=True, exist_ok=True)
+    (run_dir / "review_bundle.json").write_text(
+        json.dumps({"recommendation": "ACCEPT", "run_id": run_id}),
+        encoding="utf-8",
+    )
+
+    changed = ReviewManager(config).accept(run_id)
+    assert changed == ["src/a.js"]
+    assert (primary / "src" / "a.js").read_text(encoding="utf-8") == "const newName = 1;\n"
+    assert (mirror / "src" / "a.js").read_text(encoding="utf-8") == "const newName = 1;\n"
+
+    decision = json.loads((run_dir / "developer_decision.json").read_text(encoding="utf-8"))
+    assert decision["decision"] == "accepted"
+    assert any(Path(path).resolve() == mirror.resolve() for path in decision["mirrored_to"])
 
 
 def test_allowed_files_normalizes_windows_separators(tmp_path: Path):

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import shutil
 from pathlib import Path
 from typing import Any
 
@@ -27,7 +28,12 @@ class ReviewManager:
             raise RuntimeError("Regression/validation recommends REJECT. Use --force only after manual inspection.")
         workspace = CandidateWorkspace(self.config, run_id)
         changed = workspace.accept(force=force)
-        self._decision(run_id, "accepted", {"files": changed, "forced": force})
+        mirrored_to = self._mirror_accepted_files(changed)
+        self._decision(
+            run_id,
+            "accepted",
+            {"files": changed, "forced": force, "mirrored_to": mirrored_to},
+        )
         if not self.config.keep_candidate_worktrees:
             workspace.cleanup()
         return changed
@@ -37,6 +43,33 @@ class ReviewManager:
         self._decision(run_id, "declined", {})
         if not self.config.keep_candidate_worktrees:
             CandidateWorkspace(self.config, run_id).cleanup()
+
+    def _mirror_accepted_files(self, changed: list[str]) -> list[str]:
+        """Copy accepted files from the primary project into configured mirror roots."""
+        mirrored: list[str] = []
+        if not changed or not self.config.accept_mirror_roots:
+            return mirrored
+        primary = self.config.project_path
+        for raw in self.config.accept_mirror_roots:
+            mirror = Path(raw).expanduser()
+            if not mirror.is_absolute():
+                mirror = (primary / mirror).resolve()
+            else:
+                mirror = mirror.resolve()
+            if not mirror.exists() or not mirror.is_dir():
+                print(f"[Review] Accept mirror skipped (missing): {mirror}")
+                continue
+            for rel in changed:
+                src = primary / rel
+                if not src.exists() or not src.is_file():
+                    print(f"[Review] Accept mirror skipped missing primary file: {rel}")
+                    continue
+                dst = mirror / rel
+                dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, dst)
+            mirrored.append(str(mirror))
+            print(f"[Review] Mirrored accepted files to: {mirror}")
+        return mirrored
 
     def _decision(self, run_id: str, decision: str, detail: dict[str, Any]) -> None:
         timestamp = dt.datetime.now(dt.timezone.utc).isoformat()

@@ -70,6 +70,8 @@ class AnalyzerConfig:
     # Candidate working-copy settings.
     worktree_dir_name: str = "worktrees"
     keep_candidate_worktrees: bool = True
+    # Extra project roots that receive a copy of accepted files (relative to project_root or absolute).
+    accept_mirror_roots: list[str] = field(default_factory=list)
 
     # Frontend validation. These run *against the temporary candidate copy*.
     validation_commands: list[ValidationCommandConfig] = field(
