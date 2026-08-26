@@ -1,0 +1,53 @@
+{
+  "state": "empty",
+  "page_url": "http://127.0.0.1:41731/",
+  "route_pattern": "**/api/profile*",
+  "api_response_seen": true,
+  "navigation_error": null,
+  "dom": [],
+  "body_text": "",
+  "layout_issues": [],
+  "console_errors": [
+    "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/json\". Strict MIME type checking is enforced for module scripts per HTML spec."
+  ],
+  "page_errors": [],
+  "accessibility": {
+    "available": true,
+    "violations": [
+      {
+        "id": "html-has-lang",
+        "impact": "serious",
+        "description": "Ensure every HTML document has a lang attribute",
+        "help": "<html> element must have a lang attribute",
+        "nodes": [
+          [
+            "html"
+          ]
+        ]
+      },
+      {
+        "id": "landmark-one-main",
+        "impact": "moderate",
+        "description": "Ensure the document has a main landmark",
+        "help": "Document should have one main landmark",
+        "nodes": [
+          [
+            "html"
+          ]
+        ]
+      },
+      {
+        "id": "page-has-heading-one",
+        "impact": "moderate",
+        "description": "Ensure that the page, or at least one of its frames contains a level-one heading",
+        "help": "Page should contain a level-one heading",
+        "nodes": [
+          [
+            "html"
+          ]
+        ]
+      }
+    ]
+  },
+  "screenshot": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260826-162929-1b880e42\\regression\\attempt-1\\candidate\\empty\\screenshot.png"
+}

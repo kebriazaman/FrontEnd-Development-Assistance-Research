@@ -1,0 +1,13 @@
+{
+  "summary": "Adapt frontend to use 'fullName' instead of 'customerName'.",
+  "changes": [
+    {
+      "path": "src/components/ProfileHeader.jsx",
+      "new_content": "export default function ProfileHeader({ profile, busy = false, onEditProfile }) {\n  return (\n    <section className=\"card\" data-testid=\"profile-card\">\n      <h1 data-testid=\"customer-name\">{profile.fullName}</h1>\n      <p data-testid=\"customer-email\">{profile.email}</p>\n      <button type=\"button\" disabled={busy} onClick={onEditProfile}>\n        {busy ? 'Updating API…' : 'Edit Profile'}\n      </button>\n      <p style={{ fontSize: '0.85rem', opacity: 0.75 }}>\n        Click Edit Profile to switch the API schema (v1 ↔ v2). FDA monitor should detect the change.\n      </p>\n    </section>\n  );\n}\n",
+      "rationale": "The API schema changed the 'customerName' field to 'fullName'. Adaptation ensures correct display of the customer's name."
+    }
+  ],
+  "confidence": 0.9,
+  "requires_manual_review": false,
+  "notes": []
+}

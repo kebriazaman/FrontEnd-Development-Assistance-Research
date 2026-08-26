@@ -43,6 +43,7 @@
   "llm_timeout_seconds": 300,
   "worktree_dir_name": "worktrees",
   "keep_candidate_worktrees": true,
+  "accept_mirror_roots": [],
   "validation_commands": [
     {
       "name": "lint",

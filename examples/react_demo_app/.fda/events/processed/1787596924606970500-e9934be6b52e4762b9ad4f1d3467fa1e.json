@@ -1,1 +1,0 @@
-{"event_id": "e9934be6b52e4762b9ad4f1d3467fa1e", "observed_at": "2026-08-24T18:42:04Z", "method": "GET", "url": "http://127.0.0.1:8000/api/profile", "endpoint": "/api/profile", "host": "127.0.0.1", "status_code": 200, "page_url": "http://127.0.0.1:5173/", "route": "/", "response_json": {"fullName": "Ali", "email": "ali@example.com"}}

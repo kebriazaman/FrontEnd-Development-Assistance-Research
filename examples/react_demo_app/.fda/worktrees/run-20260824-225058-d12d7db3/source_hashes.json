@@ -1,6 +1,0 @@
-{
-  "src\\api\\profileApi.js": "85dfa2481190527d7d109ce8c474218d6b41f6f95884a7d89c46c47dfb661995",
-  "src\\components\\ProfileHeader.jsx": "e9fc478d53905ac88ae9a2684dbf933f920b827ac3afe06d593e84be6a86b7af",
-  "src\\hooks\\useProfile.js": "163f77ddbe294dcb56db35ad2fc869cc3b2e85a63be6955a13f1fb1012ccc0ab",
-  "src\\pages\\ProfilePage.jsx": "c2e4aaabf618bd45bf5f6909ec07991e2264587aa4bb4fbb547acb1603a17fa8"
-}

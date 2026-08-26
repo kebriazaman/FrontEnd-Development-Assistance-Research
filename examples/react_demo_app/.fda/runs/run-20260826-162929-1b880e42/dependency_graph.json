@@ -1,0 +1,605 @@
+{
+  "nodes": [
+    {
+      "id": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:getProfile:4",
+      "kind": "function",
+      "name": "getProfile",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js",
+      "line": 4,
+      "metadata": {}
+    },
+    {
+      "id": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:triggerSchemaChange:11",
+      "kind": "function",
+      "name": "triggerSchemaChange",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js",
+      "line": 11,
+      "metadata": {}
+    },
+    {
+      "id": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\App.jsx:App:2",
+      "kind": "component",
+      "name": "App",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\App.jsx",
+      "line": 2,
+      "metadata": {}
+    },
+    {
+      "id": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "kind": "component",
+      "name": "ProfileHeader",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+      "line": 1,
+      "metadata": {}
+    },
+    {
+      "id": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "kind": "hook",
+      "name": "useProfile",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js",
+      "line": 4,
+      "metadata": {}
+    },
+    {
+      "id": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:ProfilePage:4",
+      "kind": "component",
+      "name": "ProfilePage",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx",
+      "line": 4,
+      "metadata": {}
+    },
+    {
+      "id": "endpoint:GET:/:id/api/profile",
+      "kind": "endpoint",
+      "name": "GET /:id/api/profile",
+      "file": null,
+      "line": null,
+      "metadata": {
+        "method": "GET",
+        "endpoint": "/:id/api/profile"
+      }
+    },
+    {
+      "id": "endpoint:POST:/:id/api/trigger-schema-change",
+      "kind": "endpoint",
+      "name": "POST /:id/api/trigger-schema-change",
+      "file": null,
+      "line": null,
+      "metadata": {
+        "method": "POST",
+        "endpoint": "/:id/api/trigger-schema-change"
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:6:response.ok",
+      "kind": "field_use",
+      "name": "response.ok",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js",
+      "line": 6,
+      "metadata": {
+        "root": "response",
+        "path": "ok",
+        "leaf": "ok",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:6:response.status",
+      "kind": "field_use",
+      "name": "response.status",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js",
+      "line": 6,
+      "metadata": {
+        "root": "response",
+        "path": "status",
+        "leaf": "status",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:7:response.json",
+      "kind": "field_use",
+      "name": "response.json",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js",
+      "line": 7,
+      "metadata": {
+        "root": "response",
+        "path": "json",
+        "leaf": "json",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:15:response.ok",
+      "kind": "field_use",
+      "name": "response.ok",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js",
+      "line": 15,
+      "metadata": {
+        "root": "response",
+        "path": "ok",
+        "leaf": "ok",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:15:response.status",
+      "kind": "field_use",
+      "name": "response.status",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js",
+      "line": 15,
+      "metadata": {
+        "root": "response",
+        "path": "status",
+        "leaf": "status",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:16:response.json",
+      "kind": "field_use",
+      "name": "response.json",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js",
+      "line": 16,
+      "metadata": {
+        "root": "response",
+        "path": "json",
+        "leaf": "json",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:profile",
+      "kind": "prop",
+      "name": "ProfileHeader.profile",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+      "line": 1,
+      "metadata": {
+        "prop_name": "profile"
+      }
+    },
+    {
+      "id": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:busy",
+      "kind": "prop",
+      "name": "ProfileHeader.busy",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+      "line": 1,
+      "metadata": {
+        "prop_name": "busy"
+      }
+    },
+    {
+      "id": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:onEditProfile",
+      "kind": "prop",
+      "name": "ProfileHeader.onEditProfile",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+      "line": 1,
+      "metadata": {
+        "prop_name": "onEditProfile"
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:4:profile.customerName",
+      "kind": "jsx_binding",
+      "name": "profile.customerName",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+      "line": 4,
+      "metadata": {
+        "root": "profile",
+        "path": "customerName",
+        "leaf": "customerName",
+        "in_jsx": true,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:4:profile.fullName",
+      "kind": "jsx_binding",
+      "name": "profile.fullName",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+      "line": 4,
+      "metadata": {
+        "root": "profile",
+        "path": "fullName",
+        "leaf": "fullName",
+        "in_jsx": true,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:5:profile.email",
+      "kind": "jsx_binding",
+      "name": "profile.email",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+      "line": 5,
+      "metadata": {
+        "root": "profile",
+        "path": "email",
+        "leaf": "email",
+        "in_jsx": true,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:25:getProfile()\r\n      .then((data) => { if (active) setProfile(data); })\r\n      .catch((err) => { if (active) setError(err); }).finally",
+      "kind": "field_use",
+      "name": "getProfile()\r\n      .then((data) => { if (active) setProfile(data); })\r\n      .catch((err) => { if (active) setError(err); }).finally",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js",
+      "line": 25,
+      "metadata": {
+        "root": "getProfile()\r\n      ",
+        "path": "then((data) => { if (active) setProfile(data); })\r\n      .catch((err) => { if (active) setError(err); }).finally",
+        "leaf": "finally",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:25:getProfile()\r\n      .then((data) => { if (active) setProfile(data); }).catch",
+      "kind": "field_use",
+      "name": "getProfile()\r\n      .then((data) => { if (active) setProfile(data); }).catch",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js",
+      "line": 25,
+      "metadata": {
+        "root": "getProfile()\r\n      ",
+        "path": "then((data) => { if (active) setProfile(data); }).catch",
+        "leaf": "catch",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:25:getProfile().then",
+      "kind": "field_use",
+      "name": "getProfile().then",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js",
+      "line": 25,
+      "metadata": {
+        "root": "getProfile()",
+        "path": "then",
+        "leaf": "then",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "state:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:profile:5",
+      "kind": "state",
+      "name": "profile",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js",
+      "line": 5,
+      "metadata": {
+        "setter": "setProfile"
+      }
+    },
+    {
+      "id": "state:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:loading:6",
+      "kind": "state",
+      "name": "loading",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js",
+      "line": 6,
+      "metadata": {
+        "setter": "setLoading"
+      }
+    },
+    {
+      "id": "state:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:error:7",
+      "kind": "state",
+      "name": "error",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js",
+      "line": 7,
+      "metadata": {
+        "setter": "setError"
+      }
+    },
+    {
+      "id": "state:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:busy:8",
+      "kind": "state",
+      "name": "busy",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js",
+      "line": 8,
+      "metadata": {
+        "setter": "setBusy"
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:14:error.message",
+      "kind": "jsx_binding",
+      "name": "error.message",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx",
+      "line": 14,
+      "metadata": {
+        "root": "error",
+        "path": "message",
+        "leaf": "message",
+        "in_jsx": true,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:19:Object.keys(profile).length",
+      "kind": "field_use",
+      "name": "Object.keys(profile).length",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx",
+      "line": 19,
+      "metadata": {
+        "root": "Object",
+        "path": "keys(profile).length",
+        "leaf": "length",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    },
+    {
+      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:19:Object.keys",
+      "kind": "field_use",
+      "name": "Object.keys",
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx",
+      "line": 19,
+      "metadata": {
+        "root": "Object",
+        "path": "keys",
+        "leaf": "keys",
+        "in_jsx": false,
+        "jsx_element": null
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:getProfile:4",
+      "target": "endpoint:GET:/:id/api/profile",
+      "kind": "CALLS_ENDPOINT",
+      "metadata": {
+        "line": 5
+      }
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:triggerSchemaChange:11",
+      "target": "endpoint:POST:/:id/api/trigger-schema-change",
+      "kind": "CALLS_ENDPOINT",
+      "metadata": {
+        "line": 12
+      }
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:getProfile:4",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:6:response.ok",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:getProfile:4",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:6:response.status",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:getProfile:4",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:7:response.json",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:triggerSchemaChange:11",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:15:response.ok",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:triggerSchemaChange:11",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:15:response.status",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:triggerSchemaChange:11",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:16:response.json",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\App.jsx:App:2",
+      "target": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:ProfilePage:4",
+      "kind": "RENDERS_COMPONENT",
+      "metadata": {
+        "line": 2
+      }
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "target": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:profile",
+      "kind": "RECEIVES_PROP",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "target": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:busy",
+      "kind": "RECEIVES_PROP",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "target": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:onEditProfile",
+      "kind": "RECEIVES_PROP",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:4:profile.customerName",
+      "kind": "RENDERS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:4:profile.fullName",
+      "kind": "RENDERS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:5:profile.email",
+      "kind": "RENDERS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:getProfile:4",
+      "kind": "CALLS",
+      "metadata": {
+        "line": 14
+      }
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:getProfile:4",
+      "kind": "CALLS",
+      "metadata": {
+        "line": 25
+      }
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:triggerSchemaChange:11",
+      "kind": "CALLS",
+      "metadata": {
+        "line": 36
+      }
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\api\\profileApi.js:getProfile:4",
+      "kind": "CALLS",
+      "metadata": {
+        "line": 37
+      }
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:25:getProfile()\r\n      .then((data) => { if (active) setProfile(data); })\r\n      .catch((err) => { if (active) setError(err); }).finally",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:25:getProfile()\r\n      .then((data) => { if (active) setProfile(data); }).catch",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:25:getProfile().then",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "state:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:profile:5",
+      "kind": "DECLARES_STATE",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "state:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:loading:6",
+      "kind": "DECLARES_STATE",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "state:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:error:7",
+      "kind": "DECLARES_STATE",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "target": "state:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:busy:8",
+      "kind": "DECLARES_STATE",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:ProfilePage:4",
+      "target": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\hooks\\useProfile.js:useProfile:4",
+      "kind": "CALLS",
+      "metadata": {
+        "line": 5
+      }
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:ProfilePage:4",
+      "target": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "kind": "RENDERS_COMPONENT",
+      "metadata": {
+        "line": 22
+      }
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:ProfilePage:4",
+      "target": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:profile",
+      "kind": "PASSES_PROP",
+      "metadata": {
+        "line": 22,
+        "expression": "profile"
+      }
+    },
+    {
+      "source": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:profile",
+      "target": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "kind": "RECEIVED_BY",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:ProfilePage:4",
+      "target": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:busy",
+      "kind": "PASSES_PROP",
+      "metadata": {
+        "line": 22,
+        "expression": "busy"
+      }
+    },
+    {
+      "source": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:busy",
+      "target": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "kind": "RECEIVED_BY",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:ProfilePage:4",
+      "target": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:onEditProfile",
+      "kind": "PASSES_PROP",
+      "metadata": {
+        "line": 22,
+        "expression": "onEditProfile"
+      }
+    },
+    {
+      "source": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:onEditProfile",
+      "target": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
+      "kind": "RECEIVED_BY",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:ProfilePage:4",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:14:error.message",
+      "kind": "RENDERS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:ProfilePage:4",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:19:Object.keys(profile).length",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    },
+    {
+      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:ProfilePage:4",
+      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\pages\\ProfilePage.jsx:19:Object.keys",
+      "kind": "READS_FIELD",
+      "metadata": {}
+    }
+  ]
+}

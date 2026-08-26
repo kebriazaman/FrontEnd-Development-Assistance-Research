@@ -1,0 +1,76 @@
+{
+  "run_id": "run-20260826-162929-1b880e42",
+  "endpoint": "/api/profile",
+  "method": "GET",
+  "page_url": "http://127.0.0.1:5173/",
+  "route": "/",
+  "old_schema": {
+    "properties": {
+      "customerName": {
+        "type": "string"
+      },
+      "email": {
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "new_schema": {
+    "type": "object",
+    "properties": {
+      "email": {
+        "type": "string"
+      },
+      "fullName": {
+        "type": "string"
+      }
+    }
+  },
+  "changes": [
+    {
+      "kind": "field_renamed",
+      "old_path": "customerName",
+      "new_path": "fullName",
+      "old_type": "string",
+      "new_type": "string",
+      "confidence": 0.85,
+      "evidence": {
+        "value_similarity": 1.0,
+        "name_similarity": 0.5,
+        "type_compatibility": 1.0
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+      "symbol": "ProfileHeader",
+      "line": 4,
+      "reason": "Keyword/field fallback: changed API field name occurs in a JavaScript property access.",
+      "field_expression": "profile.customerName",
+      "dependency_path": []
+    }
+  ],
+  "snippets": [
+    {
+      "file": "src\\components\\ProfileHeader.jsx",
+      "symbol": "ProfileHeader",
+      "kind": "component",
+      "start_line": 1,
+      "end_line": 14,
+      "source": "function ProfileHeader({ profile, busy = false, onEditProfile }) {\r\n  return (\r\n    <section className=\"card\" data-testid=\"profile-card\">\r\n      <h1 data-testid=\"customer-name\">{profile.customerName ?? profile.fullName}</h1>\r\n      <p data-testid=\"customer-email\">{profile.email}</p>\r\n      <button type=\"button\" disabled={busy} onClick={onEditProfile}>\r\n        {busy ? 'Updating API…' : 'Edit Profile'}\r\n      </button>\r\n      <p style={{ fontSize: '0.85rem', opacity: 0.75 }}>\r\n        Click Edit Profile to switch the API schema (v1 ↔ v2). FDA monitor should detect the change.\r\n      </p>\r\n    </section>\r\n  );\r\n}",
+      "reasons": [
+        "Keyword/field fallback: changed API field name occurs in a JavaScript property access."
+      ]
+    }
+  ],
+  "constraints": [
+    "Modify only code required by the detected API schema change.",
+    "Do not modify backend code or unrelated frontend files.",
+    "Preserve existing UI structure and behavior unless the schema change requires a safe adaptation.",
+    "Preserve loading, success, empty, and error states.",
+    "Handle null, undefined, and missing values safely.",
+    "Do not invent backend fields that are absent from the new schema.",
+    "Return a focused patch suitable for application in a temporary working copy."
+  ]
+}
