@@ -8,6 +8,7 @@ Description-Content-Type: text/markdown
 License-File: LICENSE
 Requires-Dist: tree-sitter<0.27,>=0.25
 Requires-Dist: tree-sitter-javascript<0.26,>=0.25
+Requires-Dist: python-dotenv>=1.0
 Provides-Extra: regression
 Requires-Dist: playwright>=1.45; extra == "regression"
 Requires-Dist: Pillow>=10.0; extra == "regression"
@@ -491,13 +492,21 @@ axe-core
 llm-provider
 ```
 
-Then start the persistent analyzer:
+Then start the assistant. **Preferred path (no CLI Accept/Decline):** use the desktop UI, which owns monitoring and lets you click **Accept fix** / **Reject fix**:
+
+```powershell
+fda desktop --config ".\examples\react_demo_app\.fda\config.json"
+```
+
+In the window, click **Start watching**. Do **not** also run `fda monitor` in another terminal while the desktop app is watching.
+
+Alternative (CLI-only monitoring, no review buttons):
 
 ```powershell
 fda monitor --config ".\examples\react_demo_app\.fda\config.json"
 ```
 
-Expected startup is similar to:
+Expected monitor startup (in the desktop activity log, or in the CLI terminal) is similar to:
 
 ```text
 [Analyzer] Indexed ...
@@ -508,25 +517,23 @@ Expected startup is similar to:
 
 For a normal remote API, you can configure a dedicated browser profile to use HTTP/HTTPS proxy `127.0.0.1:8080`.
 
-For the included demo, both the API and frontend are on loopback (`127.0.0.1`). Chromium-based browsers normally have special loopback handling, so the most reproducible Windows demo is to launch a **dedicated Microsoft Edge profile** and explicitly force loopback requests through the proxy.
+For the included demo, both the API and frontend are on loopback (`127.0.0.1`). Chromium-based browsers normally have special loopback handling, so the most reproducible Windows demo is to launch the helper script (or a dedicated Edge profile) and force loopback through the proxy:
 
-PowerShell example:
+```powershell
+.\examples\react_demo_app\start_proxied_edge.ps1
+```
+
+Or manually:
 
 ```powershell
 $edge = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"
 if (!(Test-Path $edge)) { $edge = "$env:ProgramFiles\Microsoft\Edge\Application\msedge.exe" }
-Start-Process $edge -ArgumentList "--user-data-dir=$env:TEMP\fda-edge-profile","--proxy-server=http://127.0.0.1:8080","--proxy-bypass-list=<-loopback>"
-```
-
-In that browser, open:
-
-```text
-http://127.0.0.1:5173
+Start-Process $edge -ArgumentList "--user-data-dir=$env:TEMP\fda-edge-profile","--proxy-server=http://127.0.0.1:8080","--proxy-bypass-list=<-loopback>","http://127.0.0.1:5173"
 ```
 
 The frontend's JavaScript calls `GET http://127.0.0.1:8000/api/profile`; the browser executes that call through the development proxy, and the Python assistant records the first JSON response as the baseline schema.
 
-You should see something similar in Terminal 3:
+You should see something similar in the desktop activity log (or monitor terminal):
 
 ```text
 [Schema] Baseline stored: GET /api/profile
@@ -534,25 +541,15 @@ You should see something similar in Terminal 3:
 
 ### Trigger a schema change
 
-Open:
+In the proxied browser, click **Edit Profile** on the demo page (preferred). That flips `api_version.txt` between `v1` and `v2` and reloads the profile.
+
+You can also edit the file manually:
 
 ```text
 examples\react_demo_app\api_version.txt
 ```
 
-Change:
-
-```text
-v1
-```
-
-to:
-
-```text
-v2
-```
-
-Save the file, then refresh the React page in the proxied browser.
+Change `v1` to `v2`, save, then refresh the React page in the proxied browser.
 
 The API changes from approximately:
 
@@ -572,7 +569,7 @@ to:
 }
 ```
 
-The monitor should now print a schema-change event and automatically begin affected-code localization and, because `auto_pipeline` is enabled, the adaptation/validation/regression workflow.
+The assistant should detect the schema change and, with `auto_pipeline` enabled, run adaptation/validation/regression. When the desktop UI shows **Needs your decision**, click **Accept fix** or **Reject fix** — no `fda accept` / `fda decline` commands required.
 
 With the mock provider this is only a **pipeline test**. Do not use mock-provider results in the thesis experiments.
 
@@ -746,29 +743,43 @@ For controlled experiments, record the provider/model/version/configuration used
 
 ## Desktop/tray mode on Windows
 
+This is the **recommended** way to Accept / Reject fixes without CLI commands.
+
 Do **not** run `fda monitor` separately if you want the desktop UI to own the monitoring process.
 
-Run:
+Install desktop extras if needed (`pip install -e ".[desktop]"` or `".[all]"`), then run:
 
 ```powershell
 fda desktop --config "C:\Users\YourName\Projects\my-react-app\.fda\config.json"
 ```
 
-The PySide6 window can:
+Demo project:
 
-- start/stop background monitoring;
-- remain available in the Windows system tray;
-- list schema-change runs;
-- show the final review bundle and patch;
-- expose **Accept** and **Decline** controls.
+```powershell
+fda desktop --config ".\examples\react_demo_app\.fda\config.json"
+```
 
-The developer's source remains unchanged until **Accept**.
+In the window:
+
+1. Click **Start watching**.
+2. Use your proxied browser against the running frontend.
+3. When a schema change is adapted, the list shows **Needs your decision** and a tray toast appears.
+4. Read the plain-language summary and proposed code diff.
+5. Click **Accept fix** or **Reject fix** (with confirmation).
+
+The window also:
+
+- stays available in the Windows system tray (closing the window hides it; use tray **Quit** to exit and stop watching);
+- shows validation / regression Pass–Fail summaries;
+- disables Accept/Reject while a run is still processing or already decided.
+
+The developer's source remains unchanged until **Accept fix**.
 
 ---
 
 ## Manual pipeline/review commands
 
-If `auto_pipeline` is disabled, or if you deliberately want to run stages manually:
+Use these when you are not using the desktop UI, if `auto_pipeline` is disabled, or if you deliberately want to run stages manually:
 
 ```powershell
 fda runs --config "C:\Users\YourName\Projects\my-react-app\.fda\config.json"

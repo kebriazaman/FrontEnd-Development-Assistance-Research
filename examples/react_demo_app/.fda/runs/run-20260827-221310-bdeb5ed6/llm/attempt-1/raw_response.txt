@@ -1,0 +1,13 @@
+{
+  "summary": "Updated API field from 'customerName' to 'fullName'.",
+  "changes": [
+    {
+      "path": "src/components/ProfileHeader.jsx",
+      "new_content": "export default function ProfileHeader({ profile, busy = false, onEditProfile }) {\n  return (\n    <section className=\"card\" data-testid=\"profile-card\">\n      <h1 data-testid=\"customer-name\">{profile.fullName}</h1>\n      <p data-testid=\"customer-email\">{profile.email}</p>\n      <button type=\"button\" disabled={busy} onClick={onEditProfile}>\n        {busy ? 'Updating API…' : 'Edit Profile'}\n      </button>\n      <p style={{ fontSize: '0.85rem', opacity: 0.75 }}>\n        Click Edit Profile to switch the API schema (v1 ↔ v2). FDA monitor should detect the change.\n      </p>\n    </section>\n  );\n}\n",
+      "rationale": "Adapted to use 'fullName' as 'customerName' was renamed to 'fullName'."
+    }
+  ],
+  "confidence": 0.85,
+  "requires_manual_review": false,
+  "notes": []
+}

@@ -185,20 +185,6 @@
       }
     },
     {
-      "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:4:profile.customerName",
-      "kind": "jsx_binding",
-      "name": "profile.customerName",
-      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
-      "line": 4,
-      "metadata": {
-        "root": "profile",
-        "path": "customerName",
-        "leaf": "customerName",
-        "in_jsx": true,
-        "jsx_element": null
-      }
-    },
-    {
       "id": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:4:profile.fullName",
       "kind": "jsx_binding",
       "name": "profile.fullName",
@@ -428,12 +414,6 @@
       "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
       "target": "prop:symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1:onEditProfile",
       "kind": "RECEIVES_PROP",
-      "metadata": {}
-    },
-    {
-      "source": "symbol:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:ProfileHeader:1",
-      "target": "field:C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx:4:profile.customerName",
-      "kind": "RENDERS_FIELD",
       "metadata": {}
     },
     {

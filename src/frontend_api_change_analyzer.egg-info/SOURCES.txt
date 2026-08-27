@@ -46,6 +46,7 @@ src/frontend_analyzer/storage/__init__.py
 src/frontend_analyzer/storage/database.py
 src/frontend_analyzer/util/__init__.py
 src/frontend_analyzer/util/jsonio.py
+src/frontend_analyzer/util/process.py
 src/frontend_analyzer/util/redact.py
 src/frontend_analyzer/util/url.py
 src/frontend_analyzer/validation/__init__.py

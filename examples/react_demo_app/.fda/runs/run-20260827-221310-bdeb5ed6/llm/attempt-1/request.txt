@@ -1,0 +1,131 @@
+You are the code-adaptation module of a development-time frontend maintenance research framework.
+Your job is to adapt ONLY frontend JavaScript/JSX code that is demonstrably affected by an observed REST/JSON API response-schema change.
+
+Hard constraints:
+1. Do not change backend code.
+2. Do not modify unrelated frontend files.
+3. Preserve the existing UI structure and behavior unless the API change requires a safe adaptation.
+4. Preserve loading, success, empty, and error states.
+5. Handle null, undefined, removed, moved, renamed, and type-changed data safely.
+6. Do not invent backend fields that do not exist in the new schema/payload.
+7. Prefer minimal focused changes.
+8. Return STRICT JSON only. No markdown fences and no commentary outside JSON.
+
+Required JSON shape:
+{
+  "summary": "short explanation",
+  "changes": [
+    {
+      "path": "relative/path/from/project/root.jsx",
+      "new_content": "COMPLETE replacement content for this file",
+      "rationale": "why this file had to change"
+    }
+  ],
+  "confidence": 0.0,
+  "requires_manual_review": false,
+  "notes": []
+}
+
+The `changes` array may be empty if no frontend code change is actually necessary. Never return partial snippets in `new_content`; return the complete file content for every file you change.
+
+<FDA_INPUT_JSON>
+{
+  "run_id": "run-20260827-221310-bdeb5ed6",
+  "endpoint": {
+    "method": "GET",
+    "path": "/api/profile"
+  },
+  "page_url": "http://127.0.0.1:5173/",
+  "route": "/",
+  "old_schema": {
+    "properties": {
+      "customerName": {
+        "type": "string"
+      },
+      "email": {
+        "type": "string"
+      }
+    },
+    "type": "object"
+  },
+  "new_schema": {
+    "type": "object",
+    "properties": {
+      "email": {
+        "type": "string"
+      },
+      "fullName": {
+        "type": "string"
+      }
+    }
+  },
+  "old_payload_sample": {
+    "customerName": "Ali",
+    "email": "ali@example.com"
+  },
+  "new_payload_sample": {
+    "fullName": "Ali",
+    "email": "ali@example.com"
+  },
+  "schema_changes": [
+    {
+      "kind": "field_renamed",
+      "old_path": "customerName",
+      "new_path": "fullName",
+      "old_type": "string",
+      "new_type": "string",
+      "confidence": 0.85,
+      "evidence": {
+        "value_similarity": 1.0,
+        "name_similarity": 0.5,
+        "type_compatibility": 1.0
+      }
+    }
+  ],
+  "dependency_evidence": [
+    {
+      "file": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+      "symbol": "ProfileHeader",
+      "line": 4,
+      "reason": "Keyword/field fallback: changed API field name occurs in a JavaScript property access.",
+      "field_expression": "profile.customerName",
+      "dependency_path": []
+    }
+  ],
+  "focused_dependency_graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "affected_snippets": [
+    {
+      "file": "src\\components\\ProfileHeader.jsx",
+      "symbol": "ProfileHeader",
+      "kind": "component",
+      "start_line": 1,
+      "end_line": 14,
+      "source": "function ProfileHeader({ profile, busy = false, onEditProfile }) {\r\n  return (\r\n    <section className=\"card\" data-testid=\"profile-card\">\r\n      <h1 data-testid=\"customer-name\">{profile.customerName ?? profile.fullName}</h1>\r\n      <p data-testid=\"customer-email\">{profile.email}</p>\r\n      <button type=\"button\" disabled={busy} onClick={onEditProfile}>\r\n        {busy ? 'Updating API…' : 'Edit Profile'}\r\n      </button>\r\n      <p style={{ fontSize: '0.85rem', opacity: 0.75 }}>\r\n        Click Edit Profile to switch the API schema (v1 ↔ v2). FDA monitor should detect the change.\r\n      </p>\r\n    </section>\r\n  );\r\n}",
+      "reasons": [
+        "Keyword/field fallback: changed API field name occurs in a JavaScript property access."
+      ]
+    }
+  ],
+  "constraints": [
+    "Modify only code required by the detected API schema change.",
+    "Do not modify backend code or unrelated frontend files.",
+    "Preserve existing UI structure and behavior unless the schema change requires a safe adaptation.",
+    "Preserve loading, success, empty, and error states.",
+    "Handle null, undefined, and missing values safely.",
+    "Do not invent backend fields that are absent from the new schema.",
+    "Return a focused patch suitable for application in a temporary working copy."
+  ],
+  "allowed_files": [
+    "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx",
+    "src\\components\\ProfileHeader.jsx"
+  ],
+  "file_context": {
+    "src\\components\\ProfileHeader.jsx": "export default function ProfileHeader({ profile, busy = false, onEditProfile }) {\n  return (\n    <section className=\"card\" data-testid=\"profile-card\">\n      <h1 data-testid=\"customer-name\">{profile.customerName ?? profile.fullName}</h1>\n      <p data-testid=\"customer-email\">{profile.email}</p>\n      <button type=\"button\" disabled={busy} onClick={onEditProfile}>\n        {busy ? 'Updating API…' : 'Edit Profile'}\n      </button>\n      <p style={{ fontSize: '0.85rem', opacity: 0.75 }}>\n        Click Edit Profile to switch the API schema (v1 ↔ v2). FDA monitor should detect the change.\n      </p>\n    </section>\n  );\n}\n",
+    "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\src\\components\\ProfileHeader.jsx": "export default function ProfileHeader({ profile, busy = false, onEditProfile }) {\n  return (\n    <section className=\"card\" data-testid=\"profile-card\">\n      <h1 data-testid=\"customer-name\">{profile.customerName ?? profile.fullName}</h1>\n      <p data-testid=\"customer-email\">{profile.email}</p>\n      <button type=\"button\" disabled={busy} onClick={onEditProfile}>\n        {busy ? 'Updating API…' : 'Edit Profile'}\n      </button>\n      <p style={{ fontSize: '0.85rem', opacity: 0.75 }}>\n        Click Edit Profile to switch the API schema (v1 ↔ v2). FDA monitor should detect the change.\n      </p>\n    </section>\n  );\n}\n"
+  },
+  "feedback_from_previous_attempt": null
+}
+</FDA_INPUT_JSON>

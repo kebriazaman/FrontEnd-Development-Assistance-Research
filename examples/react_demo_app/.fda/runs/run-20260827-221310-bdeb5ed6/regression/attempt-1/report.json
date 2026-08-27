@@ -1,0 +1,909 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "dom",
+      "status": "PASS",
+      "summary": "dom across tested UI states: PASS.",
+      "evidence": {
+        "states": [
+          {
+            "state": "success",
+            "name": "dom",
+            "status": "PASS",
+            "summary": "Important DOM structure is preserved.",
+            "evidence": {
+              "missing_keys": [],
+              "critical_missing": [],
+              "blanked": []
+            }
+          },
+          {
+            "state": "loading",
+            "name": "dom",
+            "status": "PASS",
+            "summary": "Important DOM structure is preserved.",
+            "evidence": {
+              "missing_keys": [],
+              "critical_missing": [],
+              "blanked": []
+            }
+          },
+          {
+            "state": "empty",
+            "name": "dom",
+            "status": "PASS",
+            "summary": "Important DOM structure is preserved.",
+            "evidence": {
+              "missing_keys": [],
+              "critical_missing": [],
+              "blanked": []
+            }
+          },
+          {
+            "state": "error",
+            "name": "dom",
+            "status": "PASS",
+            "summary": "Important DOM structure is preserved.",
+            "evidence": {
+              "missing_keys": [],
+              "critical_missing": [],
+              "blanked": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "data_binding",
+      "status": "PASS",
+      "summary": "data_binding across tested UI states: PASS.",
+      "evidence": {
+        "states": [
+          {
+            "state": "success",
+            "name": "data_binding",
+            "status": "PASS",
+            "summary": "Changed API data remains bound to visible UI where expected.",
+            "evidence": {
+              "field_evidence": [
+                {
+                  "kind": "field_renamed",
+                  "old_path": "customerName",
+                  "new_path": "fullName",
+                  "old_value": "Ali",
+                  "new_value": "Ali",
+                  "old_value_was_visible": false,
+                  "new_value_is_visible": false
+                }
+              ],
+              "failures": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "layout",
+      "status": "PASS",
+      "summary": "layout across tested UI states: PASS.",
+      "evidence": {
+        "states": [
+          {
+            "state": "success",
+            "name": "layout",
+            "status": "PASS",
+            "summary": "No new overflow/off-screen layout problems.",
+            "evidence": {
+              "new_layout_issues": [],
+              "baseline_layout_issues": []
+            }
+          },
+          {
+            "state": "loading",
+            "name": "layout",
+            "status": "PASS",
+            "summary": "No new overflow/off-screen layout problems.",
+            "evidence": {
+              "new_layout_issues": [],
+              "baseline_layout_issues": []
+            }
+          },
+          {
+            "state": "empty",
+            "name": "layout",
+            "status": "PASS",
+            "summary": "No new overflow/off-screen layout problems.",
+            "evidence": {
+              "new_layout_issues": [],
+              "baseline_layout_issues": []
+            }
+          },
+          {
+            "state": "error",
+            "name": "layout",
+            "status": "PASS",
+            "summary": "No new overflow/off-screen layout problems.",
+            "evidence": {
+              "new_layout_issues": [],
+              "baseline_layout_issues": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "visual",
+      "status": "PASS",
+      "summary": "visual across tested UI states: PASS.",
+      "evidence": {
+        "states": [
+          {
+            "state": "success",
+            "name": "visual",
+            "status": "PASS",
+            "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+            "evidence": {
+              "changed_pixel_ratio": 0.0,
+              "threshold": 0.035,
+              "size_changed": false,
+              "baseline_size": [
+                1440,
+                900
+              ],
+              "candidate_size": [
+                1440,
+                900
+              ],
+              "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\success.png"
+            }
+          },
+          {
+            "state": "loading",
+            "name": "visual",
+            "status": "PASS",
+            "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+            "evidence": {
+              "changed_pixel_ratio": 0.0,
+              "threshold": 0.035,
+              "size_changed": false,
+              "baseline_size": [
+                1440,
+                900
+              ],
+              "candidate_size": [
+                1440,
+                900
+              ],
+              "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\loading.png"
+            }
+          },
+          {
+            "state": "empty",
+            "name": "visual",
+            "status": "PASS",
+            "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+            "evidence": {
+              "changed_pixel_ratio": 0.0,
+              "threshold": 0.035,
+              "size_changed": false,
+              "baseline_size": [
+                1440,
+                900
+              ],
+              "candidate_size": [
+                1440,
+                900
+              ],
+              "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\empty.png"
+            }
+          },
+          {
+            "state": "error",
+            "name": "visual",
+            "status": "PASS",
+            "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+            "evidence": {
+              "changed_pixel_ratio": 0.0,
+              "threshold": 0.035,
+              "size_changed": false,
+              "baseline_size": [
+                1440,
+                900
+              ],
+              "candidate_size": [
+                1440,
+                900
+              ],
+              "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\error.png"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "runtime",
+      "status": "PASS",
+      "summary": "runtime across tested UI states: PASS.",
+      "evidence": {
+        "states": [
+          {
+            "state": "success",
+            "name": "runtime",
+            "status": "PASS",
+            "summary": "No new browser/runtime errors and the affected API was exercised.",
+            "evidence": {
+              "new_errors": [],
+              "baseline_errors": [
+                "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/json\". Strict MIME type checking is enforced for module scripts per HTML spec."
+              ],
+              "api_response_seen": true
+            }
+          },
+          {
+            "state": "loading",
+            "name": "runtime",
+            "status": "PASS",
+            "summary": "No new browser/runtime errors and the affected API was exercised.",
+            "evidence": {
+              "new_errors": [],
+              "baseline_errors": [
+                "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/json\". Strict MIME type checking is enforced for module scripts per HTML spec."
+              ],
+              "api_response_seen": true
+            }
+          },
+          {
+            "state": "empty",
+            "name": "runtime",
+            "status": "PASS",
+            "summary": "No new browser/runtime errors and the affected API was exercised.",
+            "evidence": {
+              "new_errors": [],
+              "baseline_errors": [
+                "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/json\". Strict MIME type checking is enforced for module scripts per HTML spec."
+              ],
+              "api_response_seen": true
+            }
+          },
+          {
+            "state": "error",
+            "name": "runtime",
+            "status": "PASS",
+            "summary": "No new browser/runtime errors and the affected API was exercised.",
+            "evidence": {
+              "new_errors": [],
+              "baseline_errors": [
+                "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+              ],
+              "api_response_seen": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "accessibility",
+      "status": "PASS",
+      "summary": "accessibility across tested UI states: PASS.",
+      "evidence": {
+        "states": [
+          {
+            "state": "success",
+            "name": "accessibility",
+            "status": "PASS",
+            "summary": "No new accessibility violations.",
+            "evidence": {
+              "new_violations": []
+            }
+          },
+          {
+            "state": "loading",
+            "name": "accessibility",
+            "status": "PASS",
+            "summary": "No new accessibility violations.",
+            "evidence": {
+              "new_violations": []
+            }
+          },
+          {
+            "state": "empty",
+            "name": "accessibility",
+            "status": "PASS",
+            "summary": "No new accessibility violations.",
+            "evidence": {
+              "new_violations": []
+            }
+          },
+          {
+            "state": "error",
+            "name": "accessibility",
+            "status": "PASS",
+            "summary": "No new accessibility violations.",
+            "evidence": {
+              "new_violations": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "state_validation",
+      "status": "PASS",
+      "summary": "Loading, success, empty, and error states are preserved.",
+      "evidence": {
+        "failed_states": []
+      }
+    },
+    {
+      "name": "state:success",
+      "status": "PASS",
+      "summary": "Success state preserved.",
+      "evidence": {
+        "checks": [
+          {
+            "name": "dom",
+            "status": "PASS",
+            "summary": "Important DOM structure is preserved.",
+            "evidence": {
+              "missing_keys": [],
+              "critical_missing": [],
+              "blanked": []
+            }
+          },
+          {
+            "name": "layout",
+            "status": "PASS",
+            "summary": "No new overflow/off-screen layout problems.",
+            "evidence": {
+              "new_layout_issues": [],
+              "baseline_layout_issues": []
+            }
+          },
+          {
+            "name": "runtime",
+            "status": "PASS",
+            "summary": "No new browser/runtime errors and the affected API was exercised.",
+            "evidence": {
+              "new_errors": [],
+              "baseline_errors": [
+                "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/json\". Strict MIME type checking is enforced for module scripts per HTML spec."
+              ],
+              "api_response_seen": true
+            }
+          },
+          {
+            "name": "data_binding",
+            "status": "PASS",
+            "summary": "Changed API data remains bound to visible UI where expected.",
+            "evidence": {
+              "field_evidence": [
+                {
+                  "kind": "field_renamed",
+                  "old_path": "customerName",
+                  "new_path": "fullName",
+                  "old_value": "Ali",
+                  "new_value": "Ali",
+                  "old_value_was_visible": false,
+                  "new_value_is_visible": false
+                }
+              ],
+              "failures": []
+            }
+          },
+          {
+            "name": "accessibility",
+            "status": "PASS",
+            "summary": "No new accessibility violations.",
+            "evidence": {
+              "new_violations": []
+            }
+          },
+          {
+            "name": "visual",
+            "status": "PASS",
+            "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+            "evidence": {
+              "changed_pixel_ratio": 0.0,
+              "threshold": 0.035,
+              "size_changed": false,
+              "baseline_size": [
+                1440,
+                900
+              ],
+              "candidate_size": [
+                1440,
+                900
+              ],
+              "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\success.png"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "state:loading",
+      "status": "PASS",
+      "summary": "Loading state preserved.",
+      "evidence": {
+        "checks": [
+          {
+            "name": "dom",
+            "status": "PASS",
+            "summary": "Important DOM structure is preserved.",
+            "evidence": {
+              "missing_keys": [],
+              "critical_missing": [],
+              "blanked": []
+            }
+          },
+          {
+            "name": "layout",
+            "status": "PASS",
+            "summary": "No new overflow/off-screen layout problems.",
+            "evidence": {
+              "new_layout_issues": [],
+              "baseline_layout_issues": []
+            }
+          },
+          {
+            "name": "runtime",
+            "status": "PASS",
+            "summary": "No new browser/runtime errors and the affected API was exercised.",
+            "evidence": {
+              "new_errors": [],
+              "baseline_errors": [
+                "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/json\". Strict MIME type checking is enforced for module scripts per HTML spec."
+              ],
+              "api_response_seen": true
+            }
+          },
+          {
+            "name": "accessibility",
+            "status": "PASS",
+            "summary": "No new accessibility violations.",
+            "evidence": {
+              "new_violations": []
+            }
+          },
+          {
+            "name": "visual",
+            "status": "PASS",
+            "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+            "evidence": {
+              "changed_pixel_ratio": 0.0,
+              "threshold": 0.035,
+              "size_changed": false,
+              "baseline_size": [
+                1440,
+                900
+              ],
+              "candidate_size": [
+                1440,
+                900
+              ],
+              "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\loading.png"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "state:empty",
+      "status": "PASS",
+      "summary": "Empty state preserved.",
+      "evidence": {
+        "checks": [
+          {
+            "name": "dom",
+            "status": "PASS",
+            "summary": "Important DOM structure is preserved.",
+            "evidence": {
+              "missing_keys": [],
+              "critical_missing": [],
+              "blanked": []
+            }
+          },
+          {
+            "name": "layout",
+            "status": "PASS",
+            "summary": "No new overflow/off-screen layout problems.",
+            "evidence": {
+              "new_layout_issues": [],
+              "baseline_layout_issues": []
+            }
+          },
+          {
+            "name": "runtime",
+            "status": "PASS",
+            "summary": "No new browser/runtime errors and the affected API was exercised.",
+            "evidence": {
+              "new_errors": [],
+              "baseline_errors": [
+                "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/json\". Strict MIME type checking is enforced for module scripts per HTML spec."
+              ],
+              "api_response_seen": true
+            }
+          },
+          {
+            "name": "accessibility",
+            "status": "PASS",
+            "summary": "No new accessibility violations.",
+            "evidence": {
+              "new_violations": []
+            }
+          },
+          {
+            "name": "visual",
+            "status": "PASS",
+            "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+            "evidence": {
+              "changed_pixel_ratio": 0.0,
+              "threshold": 0.035,
+              "size_changed": false,
+              "baseline_size": [
+                1440,
+                900
+              ],
+              "candidate_size": [
+                1440,
+                900
+              ],
+              "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\empty.png"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "state:error",
+      "status": "PASS",
+      "summary": "Error state preserved.",
+      "evidence": {
+        "checks": [
+          {
+            "name": "dom",
+            "status": "PASS",
+            "summary": "Important DOM structure is preserved.",
+            "evidence": {
+              "missing_keys": [],
+              "critical_missing": [],
+              "blanked": []
+            }
+          },
+          {
+            "name": "layout",
+            "status": "PASS",
+            "summary": "No new overflow/off-screen layout problems.",
+            "evidence": {
+              "new_layout_issues": [],
+              "baseline_layout_issues": []
+            }
+          },
+          {
+            "name": "runtime",
+            "status": "PASS",
+            "summary": "No new browser/runtime errors and the affected API was exercised.",
+            "evidence": {
+              "new_errors": [],
+              "baseline_errors": [
+                "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+              ],
+              "api_response_seen": true
+            }
+          },
+          {
+            "name": "accessibility",
+            "status": "PASS",
+            "summary": "No new accessibility violations.",
+            "evidence": {
+              "new_violations": []
+            }
+          },
+          {
+            "name": "visual",
+            "status": "PASS",
+            "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+            "evidence": {
+              "changed_pixel_ratio": 0.0,
+              "threshold": 0.035,
+              "size_changed": false,
+              "baseline_size": [
+                1440,
+                900
+              ],
+              "candidate_size": [
+                1440,
+                900
+              ],
+              "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\error.png"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "state_results": {
+    "success": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "dom",
+          "status": "PASS",
+          "summary": "Important DOM structure is preserved.",
+          "evidence": {
+            "missing_keys": [],
+            "critical_missing": [],
+            "blanked": []
+          }
+        },
+        {
+          "name": "layout",
+          "status": "PASS",
+          "summary": "No new overflow/off-screen layout problems.",
+          "evidence": {
+            "new_layout_issues": [],
+            "baseline_layout_issues": []
+          }
+        },
+        {
+          "name": "runtime",
+          "status": "PASS",
+          "summary": "No new browser/runtime errors and the affected API was exercised.",
+          "evidence": {
+            "new_errors": [],
+            "baseline_errors": [
+              "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/json\". Strict MIME type checking is enforced for module scripts per HTML spec."
+            ],
+            "api_response_seen": true
+          }
+        },
+        {
+          "name": "data_binding",
+          "status": "PASS",
+          "summary": "Changed API data remains bound to visible UI where expected.",
+          "evidence": {
+            "field_evidence": [
+              {
+                "kind": "field_renamed",
+                "old_path": "customerName",
+                "new_path": "fullName",
+                "old_value": "Ali",
+                "new_value": "Ali",
+                "old_value_was_visible": false,
+                "new_value_is_visible": false
+              }
+            ],
+            "failures": []
+          }
+        },
+        {
+          "name": "accessibility",
+          "status": "PASS",
+          "summary": "No new accessibility violations.",
+          "evidence": {
+            "new_violations": []
+          }
+        },
+        {
+          "name": "visual",
+          "status": "PASS",
+          "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+          "evidence": {
+            "changed_pixel_ratio": 0.0,
+            "threshold": 0.035,
+            "size_changed": false,
+            "baseline_size": [
+              1440,
+              900
+            ],
+            "candidate_size": [
+              1440,
+              900
+            ],
+            "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\success.png"
+          }
+        }
+      ],
+      "baseline_snapshot": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\baseline\\success\\snapshot.json",
+      "candidate_snapshot": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\candidate\\success\\snapshot.json"
+    },
+    "loading": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "dom",
+          "status": "PASS",
+          "summary": "Important DOM structure is preserved.",
+          "evidence": {
+            "missing_keys": [],
+            "critical_missing": [],
+            "blanked": []
+          }
+        },
+        {
+          "name": "layout",
+          "status": "PASS",
+          "summary": "No new overflow/off-screen layout problems.",
+          "evidence": {
+            "new_layout_issues": [],
+            "baseline_layout_issues": []
+          }
+        },
+        {
+          "name": "runtime",
+          "status": "PASS",
+          "summary": "No new browser/runtime errors and the affected API was exercised.",
+          "evidence": {
+            "new_errors": [],
+            "baseline_errors": [
+              "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/json\". Strict MIME type checking is enforced for module scripts per HTML spec."
+            ],
+            "api_response_seen": true
+          }
+        },
+        {
+          "name": "accessibility",
+          "status": "PASS",
+          "summary": "No new accessibility violations.",
+          "evidence": {
+            "new_violations": []
+          }
+        },
+        {
+          "name": "visual",
+          "status": "PASS",
+          "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+          "evidence": {
+            "changed_pixel_ratio": 0.0,
+            "threshold": 0.035,
+            "size_changed": false,
+            "baseline_size": [
+              1440,
+              900
+            ],
+            "candidate_size": [
+              1440,
+              900
+            ],
+            "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\loading.png"
+          }
+        }
+      ],
+      "baseline_snapshot": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\baseline\\loading\\snapshot.json",
+      "candidate_snapshot": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\candidate\\loading\\snapshot.json"
+    },
+    "empty": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "dom",
+          "status": "PASS",
+          "summary": "Important DOM structure is preserved.",
+          "evidence": {
+            "missing_keys": [],
+            "critical_missing": [],
+            "blanked": []
+          }
+        },
+        {
+          "name": "layout",
+          "status": "PASS",
+          "summary": "No new overflow/off-screen layout problems.",
+          "evidence": {
+            "new_layout_issues": [],
+            "baseline_layout_issues": []
+          }
+        },
+        {
+          "name": "runtime",
+          "status": "PASS",
+          "summary": "No new browser/runtime errors and the affected API was exercised.",
+          "evidence": {
+            "new_errors": [],
+            "baseline_errors": [
+              "Failed to load module script: Expected a JavaScript-or-Wasm module script but the server responded with a MIME type of \"application/json\". Strict MIME type checking is enforced for module scripts per HTML spec."
+            ],
+            "api_response_seen": true
+          }
+        },
+        {
+          "name": "accessibility",
+          "status": "PASS",
+          "summary": "No new accessibility violations.",
+          "evidence": {
+            "new_violations": []
+          }
+        },
+        {
+          "name": "visual",
+          "status": "PASS",
+          "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+          "evidence": {
+            "changed_pixel_ratio": 0.0,
+            "threshold": 0.035,
+            "size_changed": false,
+            "baseline_size": [
+              1440,
+              900
+            ],
+            "candidate_size": [
+              1440,
+              900
+            ],
+            "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\empty.png"
+          }
+        }
+      ],
+      "baseline_snapshot": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\baseline\\empty\\snapshot.json",
+      "candidate_snapshot": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\candidate\\empty\\snapshot.json"
+    },
+    "error": {
+      "passed": true,
+      "checks": [
+        {
+          "name": "dom",
+          "status": "PASS",
+          "summary": "Important DOM structure is preserved.",
+          "evidence": {
+            "missing_keys": [],
+            "critical_missing": [],
+            "blanked": []
+          }
+        },
+        {
+          "name": "layout",
+          "status": "PASS",
+          "summary": "No new overflow/off-screen layout problems.",
+          "evidence": {
+            "new_layout_issues": [],
+            "baseline_layout_issues": []
+          }
+        },
+        {
+          "name": "runtime",
+          "status": "PASS",
+          "summary": "No new browser/runtime errors and the affected API was exercised.",
+          "evidence": {
+            "new_errors": [],
+            "baseline_errors": [
+              "Failed to load resource: the server responded with a status of 500 (Internal Server Error)"
+            ],
+            "api_response_seen": true
+          }
+        },
+        {
+          "name": "accessibility",
+          "status": "PASS",
+          "summary": "No new accessibility violations.",
+          "evidence": {
+            "new_violations": []
+          }
+        },
+        {
+          "name": "visual",
+          "status": "PASS",
+          "summary": "Visual changed-pixel ratio=0.0000; allowed=0.0350.",
+          "evidence": {
+            "changed_pixel_ratio": 0.0,
+            "threshold": 0.035,
+            "size_changed": false,
+            "baseline_size": [
+              1440,
+              900
+            ],
+            "candidate_size": [
+              1440,
+              900
+            ],
+            "diff_image": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\diff\\error.png"
+          }
+        }
+      ],
+      "baseline_snapshot": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\baseline\\error\\snapshot.json",
+      "candidate_snapshot": "C:\\Users\\Umar Aslam\\Desktop\\FrontEnd-Development-Assistance-Research\\examples\\react_demo_app\\.fda\\runs\\run-20260827-221310-bdeb5ed6\\regression\\attempt-1\\candidate\\error\\snapshot.json"
+    }
+  },
+  "llm_reasoning": "The UI regression likely stems from an API schema change where the field `customerName` was renamed to `fullName`. This change impacts the code in `ProfileHeader.jsx`, which accesses `customerName` in the object `profile`. The key differences under the new schema pertain to the renaming of this field.\n\nThe code currently attempts a fallback approach by checking `profile.customerName` and, if unavailable, uses `profile.fullName`. This logical handling in the JavaScript code ensures that no visible UI regression occurred, as confirmed by the deterministic checks, where all states and properties passed.\n\n**Connection to API Schema Change:**\n\nThe field rename required adjustments where `customerName` was referenced in the UI. Since `profile.customerName` is involved in a conditional rendering that accounts for `fullName`, the structure effectively handles the schema change without breaking.\n\n**Repair Suggestions:**\n\n1. **Code Refactor:**\n   Remove redundancy by directly using `profile.fullName` if the future state confirms it to be permanent in the API schema:\n\n   ```jsx\n   <h1 data-testid=\"customer-name\">{profile.fullName}</h1>\n   ```\n\n2. **Testing and Validation:**\n   - Remove any direct references or documentation that might suggest `customerName` is still valid.\n   - Ensure this refactor passes all current tests which successfully handle different object states, including `null` or `undefined`.\n\n3. **Documentation Update:**\n   Document this permanent schema change, detailing that `fullName` should now be the expected field, and adjust any developer guides accordingly.\n\n4. **Consistency in Codebase:**\n   Search the codebase for similar instances where `customerName` might be used and apply consistent changes following the pattern in `ProfileHeader.jsx`.\n\nImplementing these steps will streamline code alignment with the updated API schema, ensuring more robust and maintainable code while preserving existing functionality and user experience.",
+  "attempt": 1
+}
